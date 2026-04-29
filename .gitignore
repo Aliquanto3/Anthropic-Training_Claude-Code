@@ -52,3 +52,7 @@ next-env.d.ts
 
 # claude code (user-local settings)
 .claude/settings.local.json
+
+# local debug artifacts
+/.playwright-mcp/
+/pricing-card-*.png
